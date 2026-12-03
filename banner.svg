@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 340" width="1280" height="340" role="img" aria-label="Pixels plus Prose equals Price: multimodal product price prediction">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d4a55"/>
+      <stop offset="1" stop-color="#051f27"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff9900" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#ff9900" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#ff9900" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#1d7a8a" opacity="0.35"/>
+    </pattern>
+    <marker id="arr" markerWidth="6" markerHeight="6" refX="5" refY="3" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0,0 L6,3 L0,6 z" fill="#ff9900"/>
+    </marker>
+  </defs>
+
+  <rect width="1280" height="340" rx="22" fill="url(#bg)"/>
+  <rect width="1280" height="340" rx="22" fill="url(#dots)"/>
+  <rect x="60" y="330" width="1160" height="3" fill="url(#glow)"/>
+
+  <!-- left: title -->
+  <text x="64" y="86" font-family="Consolas, 'SF Mono', Menlo, monospace" font-size="17" fill="#7fd6e4" letter-spacing="4">AMAZON ML CHALLENGE  ·  FINALIST SOLUTION</text>
+  <text x="64" y="160" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="68" font-weight="800" fill="#ffffff">Pixels <tspan fill="#ff9900">+</tspan> Prose</text>
+  <text x="64" y="232" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="68" font-weight="800" fill="#ffffff"><tspan fill="#ff9900">=</tspan> Price</text>
+  <text x="64" y="282" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" fill="#b9e6ee">Multimodal product price prediction with SigLIP + CoCa embeddings</text>
+
+  <!-- right: flow glyph -->
+  <g transform="translate(740,40) scale(0.82)">
+    <!-- image card -->
+    <rect x="0" y="0" width="120" height="92" rx="12" fill="#0a3944" stroke="#7fd6e4" stroke-width="2"/>
+    <circle cx="34" cy="30" r="9" fill="#ff9900"/>
+    <path d="M10,78 L46,44 L72,64 L92,48 L112,78 Z" fill="#1d7a8a"/>
+    <text x="60" y="114" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="15" fill="#7fd6e4">image</text>
+
+    <!-- text card -->
+    <rect x="0" y="132" width="120" height="92" rx="12" fill="#0a3944" stroke="#7fd6e4" stroke-width="2"/>
+    <rect x="16" y="152" width="88" height="8" rx="4" fill="#1d7a8a"/>
+    <rect x="16" y="170" width="70" height="8" rx="4" fill="#1d7a8a"/>
+    <rect x="16" y="188" width="82" height="8" rx="4" fill="#1d7a8a"/>
+    <text x="60" y="246" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="15" fill="#7fd6e4">text</text>
+
+    <!-- arrows to encoders -->
+    <path d="M126,46 C170,46 170,70 214,70" stroke="#ff9900" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+    <path d="M126,178 C170,178 170,154 214,154" stroke="#ff9900" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+
+    <!-- encoders -->
+    <path d="M220,40 L292,56 L292,96 L220,112 Z" fill="#12606d" stroke="#ff9900" stroke-width="2"/>
+    <text x="256" y="82" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="15" fill="#fff">SigLIP</text>
+    <path d="M220,112 L292,128 L292,168 L220,184 Z" fill="#12606d" stroke="#ff9900" stroke-width="2"/>
+    <text x="256" y="154" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="15" fill="#fff">CoCa</text>
+
+    <!-- to MLP -->
+    <path d="M298,76 C330,76 330,104 362,104" stroke="#ff9900" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+    <path d="M298,148 C330,148 330,120 362,120" stroke="#ff9900" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+
+    <!-- blend node -->
+    <circle cx="396" cy="112" r="34" fill="#0a3944" stroke="#ff9900" stroke-width="3"/>
+    <text x="396" y="106" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="13" fill="#b9e6ee">blend</text>
+    <text x="396" y="126" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="13" fill="#b9e6ee">w1·w2</text>
+
+    <path d="M434,112 L470,112" stroke="#ff9900" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+
+    <!-- price tag -->
+    <path d="M478,82 L540,82 L568,112 L540,142 L478,142 Z" fill="#ff9900"/>
+    <circle cx="492" cy="112" r="5" fill="#051f27"/>
+    <text x="528" y="124" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="800" fill="#051f27">$</text>
+  </g>
+
+  <!-- stat chips -->
+  <g font-family="Consolas, Menlo, monospace" font-size="16">
+    <rect x="800" y="294" width="150" height="30" rx="15" fill="#051f27" stroke="#ff9900"/>
+    <text x="875" y="314" text-anchor="middle" fill="#ff9900">SMAPE 40.795</text>
+    <rect x="964" y="294" width="130" height="30" rx="15" fill="#051f27" stroke="#7fd6e4"/>
+    <text x="1029" y="314" text-anchor="middle" fill="#7fd6e4">870M params</text>
+    <rect x="1108" y="294" width="120" height="30" rx="15" fill="#051f27" stroke="#7fd6e4"/>
+    <text x="1168" y="314" text-anchor="middle" fill="#7fd6e4">0.1 s/sample</text>
+  </g>
+</svg>
