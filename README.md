@@ -1,5 +1,6 @@
 <div align="center">
 
+
 <img src="assets/banner.svg" alt="Pixels + Prose = Price: multimodal product price prediction" width="100%"/>
 
 <br/>
