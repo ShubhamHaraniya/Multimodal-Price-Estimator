@@ -207,21 +207,6 @@ Quick enough to price products at scale.
 </tr>
 </table>
 
----
-
-## 🔭 What's Next
-
-- [ ] **Unimodal cross-attention**: let text and image tokens attend to each other before pooling
-- [ ] **Knowledge distillation**: compress the two-branch ensemble into a single student model
-- [ ] **Fine-tune the embedding model** instead of keeping SigLIP and CoCa frozen
-- [ ] **Generalize across a variegated products domain**: one model for very different categories
-
-
-<div align="center">
-
-**Built for the Amazon ML Challenge Finale**
-
-Made by [Shubham Haraniya](https://github.com/ShubhamHaraniya) · if this helped you, drop a ⭐
 
 <sub>Amazon is a trademark of Amazon.com, Inc. This project is an independent competition submission and is not affiliated with or endorsed by Amazon.</sub>
 
